@@ -1,0 +1,10 @@
+2026-06-02 17:40:13,633 - ERROR - name 'validate_side' is not defined
+2026-06-02 17:40:48,810 - ERROR - name 'validate_side' is not defined
+2026-06-02 17:46:38,128 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-06-02 17:53:38,588 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-06-09 10:36:17,961 - INFO - {'orderId': 123456789, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '105000.00'}
+2026-06-09 10:37:08,701 - INFO - {'orderId': 987654321, 'status': 'NEW', 'executedQty': 0, 'price': 100000.0}
+2026-06-09 10:42:40,526 - ERROR - BinanceClient.__init__() missing 2 required positional arguments: 'api_key' and 'api_secret'
+2026-06-09 10:45:28,175 - ERROR - name 'client' is not defined
+2026-06-09 10:47:20,598 - INFO - {'orderId': 123456789, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '105000.00'}
+2026-06-09 10:47:28,689 - INFO - {'orderId': 987654321, 'status': 'NEW', 'executedQty': 0, 'price': 100000.0}
